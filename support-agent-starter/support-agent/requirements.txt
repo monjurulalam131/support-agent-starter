@@ -1,3 +1,0 @@
-openai>=1.40
-# optional, only for the web demo (app.py):
-streamlit>=1.37

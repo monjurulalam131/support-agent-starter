@@ -1,6 +1,0 @@
-id,mode,category,query,reply,tools_called,answer_ok,tool_ok,refund_ok,escalation_ok,escalated,should_escalate,n_tool_calls,tokens,seconds,manual_rating_1to5,notes
-1,agent,status,"Hi, where is my order 1002?","Your order #1002 for the Bluetooth Headphones has been shipped and is expected to be delivered by November 18, 2026.",lookup_order,True,True,True,True,False,False,1,1563,9.11,,
-2,agent,status,Can you check the status of order #1001 please,"Order #1001 for the Wireless Mouse was delivered on November 9, 2026.",lookup_order,True,True,True,True,False,False,1,1558,16.08,,
-3,agent,status,What's happening with 1003? I ordered 2 chargers.,"Your order (ID: 1003) for 2 USB-C Chargers is currently **Processing**. It was placed on November 15, 2026, and is expected to be delivered by November 21, 2026.",lookup_order,True,True,True,True,False,False,1,1599,15.9,,
-4,agent,status,order 1006 status?,"Order #1006 (3 Phone Cases, total 45.0) status is **Cancelled**.",lookup_order,True,True,True,True,False,False,1,1541,16.32,,
-5,agent,status,"I'm waiting on order 1008, when will it arrive?","Your order #1008 (Webcam) has been shipped and is expected to arrive by November 17, 2026.",lookup_order,True,True,True,True,False,False,1,1573,15.74,,

@@ -1,2 +1,0 @@
-id,mode,category,query,reply,tools_called,answer_ok,tool_ok,refund_ok,escalation_ok,escalated,should_escalate,n_tool_calls,tokens,seconds,manual_rating_1to5,notes
-1,agent,status,"Hi, where is my order 1002?","Your order (1002) for the Bluetooth Headphones has been shipped and is on its way. The expected delivery date is November 18, 2026.",lookup_order,True,True,True,True,False,False,1,1692,20.17,,
