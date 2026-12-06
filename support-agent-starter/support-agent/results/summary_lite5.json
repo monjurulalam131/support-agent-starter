@@ -1,0 +1,21 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "summaries": [
+    {
+      "mode": "agent",
+      "queries": 5,
+      "answer_accuracy": "100.0%",
+      "avg_tool_calls": 1.0,
+      "avg_tokens": 1567,
+      "avg_seconds": 14.63,
+      "tool_accuracy": "100.0%",
+      "refund_correct": "100.0%",
+      "escalation_precision": "n/a",
+      "escalation_recall": "n/a",
+      "escalation_accuracy": "100.0%",
+      "answer_accuracy_by_category": {
+        "status": "100.0%"
+      }
+    }
+  ]
+}
